@@ -7,3 +7,4 @@ build/
 .vercel/
 npm-debug.log
 yarn-error.log
+npm-audit.json
